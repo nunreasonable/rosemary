@@ -33,7 +33,7 @@ What proves useful moves to `dev_production` or to a pull request upstream.
 
 ## Build
 
-There is no prebuilt binary. As for upstream: Rust 1.99 or newer, and on
+There is no prebuilt binary. Rust 1.96 or newer, as this branch's CLAUDE.md says, and on
 Debian-based systems
 `build-essential pkg-config libcurl4-openssl-dev zlib1g-dev libsdl3-dev libglu1-mesa libxkbcommon-dev`.
 
